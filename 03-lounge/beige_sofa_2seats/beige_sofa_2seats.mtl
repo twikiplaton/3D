@@ -8,7 +8,6 @@ Ks 0.089102 0.089102 0.089102
 Ni 1.000000
 d 1.000000
 illum 2
-map_Kd normalmap.jpg
 
 
 newmtl beige
@@ -29,7 +28,6 @@ Ks 0.080000 0.080000 0.080000
 Ni 1.000000
 d 1.000000
 illum 2
-map_Kd normalmap.jpg
 
 
 newmtl cosins
@@ -70,6 +68,5 @@ Ks 0.089102 0.089102 0.089102
 Ni 1.000000
 d 1.000000
 illum 2
-map_Kd cushionmap.jpg
 
 

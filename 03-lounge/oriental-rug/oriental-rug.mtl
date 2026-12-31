@@ -9,5 +9,5 @@ Ks 0.146584 0.146584 0.146584
 Ni 1.000000
 d 1.000000
 illum 2
-map_Disp /Users/katorlegaz/3D/ TEXTURES/Living room rug.jpg
-map_Kd /Users/katorlegaz/3D/ TEXTURES/Living room rug.jpg
+map_Disp rug.jpg
+map_Kd rug.jpg

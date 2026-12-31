@@ -39,4 +39,4 @@
 | Карандаш | [pencil1](03-lounge/pencil1) | [GitHub](https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/pencil1) · [scopia](licenses/scopia-LICENSE.txt) |
 | Зеркало | [rectangularMirror](03-lounge/rectangularMirror) | [GitHub](https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/contributions/contributions/rectangularMirror) · [contributions](licenses/contributions-LICENSE.txt) |
 
-Оригиналы Sweet Home 3D. Авторство и условия по коллекциям указаны в licenses и в исходных каталогах моделей.
+Модели Sweet Home 3D. Для bed1 и bed2 вместо недоступных карт добавлена процедурная текстура дерева проекта. У дивана оставлены базовые цвета обивки, у ковра исправлен путь к rug.jpg. Авторство и условия по коллекциям указаны в licenses и в исходных каталогах моделей.
