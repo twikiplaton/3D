@@ -1,0 +1,234 @@
+{
+  "basketball": {
+    "name": "Мяч",
+    "path": "01-bedroom/basketball/basketball.obj",
+    "scale": 0.008,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/basketball",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "bed1": {
+    "name": "Кровать 1",
+    "path": "01-bedroom/bed1/bed1.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/bed1",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "bed2": {
+    "name": "Кровать 2",
+    "path": "01-bedroom/bed2/bed2.obj",
+    "scale": 0.008,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/bed2",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "bed3": {
+    "name": "Кровать 3",
+    "path": "01-bedroom/bed3/bed3.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/bed3",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "bedsideTable2": {
+    "name": "Тумба",
+    "path": "01-bedroom/bedsideTable2/bedsideTable2.obj",
+    "scale": 0.0102,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/bedsideTable2",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "caballito": {
+    "name": "Лошадка",
+    "path": "01-bedroom/caballito/caballito.obj",
+    "scale": 0.0075,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/caballito",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "cupboard": {
+    "name": "Шкаф",
+    "path": "01-bedroom/cupboard/cupboard.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/cupboard",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "desklamp": {
+    "name": "Лампа",
+    "path": "01-bedroom/desklamp/desklamp.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/desklamp",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "teddyBear": {
+    "name": "Мишка",
+    "path": "01-bedroom/teddyBear/teddyBear.obj",
+    "scale": 0.0078,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/teddyBear",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "wardrobe": {
+    "name": "Платяной шкаф",
+    "path": "01-bedroom/wardrobe/wardrobe.obj",
+    "scale": 0.0095,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-by/blendswap-cc-by/wardrobe",
+    "license": "licenses/blendswap-cc-by-LICENSE.txt"
+  },
+  "wardrobeWithSlidingDoors": {
+    "name": "Шкаф-купе",
+    "path": "01-bedroom/wardrobeWithSlidingDoors/wardrobeWithSlidingDoors.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/wardrobeWithSlidingDoors",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "classic-lamppost": {
+    "name": "Фонарь",
+    "path": "02-exterior/classic-lamppost/classic-lamppost.obj",
+    "scale": 0.196,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/katorlegaz/katorlegaz/classic-lamppost",
+    "license": "licenses/katorlegaz-LICENSE.txt"
+  },
+  "flashlight": {
+    "name": "Фонарик",
+    "path": "02-exterior/flashlight/flashlight.obj",
+    "scale": 0.188,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/katorlegaz/katorlegaz/flashlight",
+    "license": "licenses/katorlegaz-LICENSE.txt"
+  },
+  "fordFocus": {
+    "name": "Ford Focus",
+    "path": "02-exterior/fordFocus/fordFocus.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-by/blendswap-cc-by/fordFocus",
+    "license": "licenses/blendswap-cc-by-LICENSE.txt"
+  },
+  "garage-door": {
+    "name": "Ворота",
+    "path": "02-exterior/garage-door/garage-door.obj",
+    "scale": 0.01065,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/garage-door",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "mofx_mailbox": {
+    "name": "Почтовый ящик",
+    "path": "02-exterior/mofx_mailbox/mofx_mailbox.obj",
+    "scale": 0.015,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/mofx_mailbox",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "privacyFence2": {
+    "name": "Забор",
+    "path": "02-exterior/privacyFence2/privacyFence2.obj",
+    "scale": 1.79,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/contributions/contributions/privacyFence2",
+    "license": "licenses/contributions-LICENSE.txt"
+  },
+  "quakingAspen": {
+    "name": "Осина",
+    "path": "02-exterior/quakingAspen/quakingAspen.obj",
+    "scale": 0.396,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/trees/trees/quakingAspen",
+    "license": "licenses/trees-LICENSE.txt"
+  },
+  "reflex_camera": {
+    "name": "Камера",
+    "path": "02-exterior/reflex_camera/reflex_camera.obj",
+    "scale": 0.0115,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/reflex_camera",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "window_2x3_regular": {
+    "name": "Окно",
+    "path": "02-exterior/window_2x3_regular/window_2x3_regular.obj",
+    "scale": [
+      0.0138,
+      0.00845,
+      0.009
+    ],
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/window_2x3_regular",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "beige_sofa_2seats": {
+    "name": "Диван",
+    "path": "03-lounge/beige_sofa_2seats/beige_sofa_2seats.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/beige_sofa_2seats",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "clothes-hanger": {
+    "name": "Вешалка",
+    "path": "03-lounge/clothes-hanger/clothes-hanger.obj",
+    "scale": 0.086,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/katorlegaz/katorlegaz/clothes-hanger",
+    "license": "licenses/katorlegaz-LICENSE.txt"
+  },
+  "coffee_table": {
+    "name": "Журнальный столик",
+    "path": "03-lounge/coffee_table/coffee_table.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/coffee_table",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "curtain": {
+    "name": "Шторы",
+    "path": "03-lounge/curtain/curtain.obj",
+    "scale": 0.016,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/curtain",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "full-bookcase": {
+    "name": "Книжный шкаф",
+    "path": "03-lounge/full-bookcase/full-bookcase.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/katorlegaz/katorlegaz/full-bookcase",
+    "license": "licenses/katorlegaz-LICENSE.txt"
+  },
+  "kids_desk_chair": {
+    "name": "Стул",
+    "path": "03-lounge/kids_desk_chair/kids_desk_chair.obj",
+    "scale": 0.007,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/kids_desk_chair",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "kids_desk_table": {
+    "name": "Стол",
+    "path": "03-lounge/kids_desk_table/kids_desk_table.obj",
+    "scale": 0.007,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/kids_desk_table",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "littlePlant": {
+    "name": "Растение",
+    "path": "03-lounge/littlePlant/littlePlant.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/blendswap-cc-0/blendswap-cc-0/littlePlant",
+    "license": "licenses/blendswap-cc-0-LICENSE.txt"
+  },
+  "little_lamp3": {
+    "name": "Лампа",
+    "path": "03-lounge/little_lamp3/little_lamp3.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/little_lamp3",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "oriental-rug": {
+    "name": "Ковёр",
+    "path": "03-lounge/oriental-rug/oriental-rug.obj",
+    "scale": 0.01,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/katorlegaz/katorlegaz/oriental-rug",
+    "license": "licenses/katorlegaz-LICENSE.txt"
+  },
+  "pencil1": {
+    "name": "Карандаш",
+    "path": "03-lounge/pencil1/pencil1.obj",
+    "scale": 0.14,
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/scopia/scopia/pencil1",
+    "license": "licenses/scopia-LICENSE.txt"
+  },
+  "rectangularMirror": {
+    "name": "Зеркало",
+    "path": "03-lounge/rectangularMirror/rectangularMirror.obj",
+    "scale": [
+      0.026,
+      0.023,
+      0.023
+    ],
+    "origin": "https://github.com/ralic/sweethome-3d/tree/179a9a91a9fa9f2aff13b16cdc2e669885402af2/3DModels/contributions/contributions/rectangularMirror",
+    "license": "licenses/contributions-LICENSE.txt"
+  }
+}
