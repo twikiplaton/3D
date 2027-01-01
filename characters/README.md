@@ -26,3 +26,19 @@ bash review.sh A B
 ```
 
 Скрипт review.sh проверяет каждую модель, импортирует её в Blender, сгибает пальцы на обеих руках, возвращает их в исходную позу и выводит контрольный кадр каждой пары.
+
+## Артём и мать
+
+[Артём](Artem.glb) · [Мать](Mother.glb)
+
+Модели в исходной позе для повторной анимации. Скелет MakeHuman, повороты пальцев, семь морфов лица. Материалы GLB упрощены для переноса между редакторами. У матери материал костюма одноцветный. Клип интервью и освещение комнаты в файлы персонажей не входят.
+
+Исходники адаптации находятся в family-source, лицензия AGPL-3.0. Использованы те же репозитории и ревизии, что для братьев. Для повторного экспорта разверните папки mh и assets аналогично инструкции выше рядом с family-source в scratch. Скопируйте из assets/base исходные PNG для young_lightskinned_female_diffuse, male_casualsuit02_diffuse, female_casualsuit01_diffuse, short02_diffuse, ponytail01_diffuse, eyebrow011 и brownlight_eye в scratch/tex. Нужны полноценные PNG из Git LFS. Требуются Python, NumPy, SciPy, Pillow, ModernGL и EGL.
+
+```bash
+cd family-source
+mkdir -p build/n casting
+export PYTHONPATH="$PWD:$PWD/scene01:$PWD/scene02:$PWD/next"
+cd next
+python assets.py
+```

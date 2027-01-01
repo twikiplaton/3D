@@ -1,5 +1,7 @@
 # Дело №001 · Реквизит
  
+[Артём](characters/Artem.glb) · [Мать](characters/Mother.glb)
+
 [Марк и Лёва · GLB, по два варианта](characters) · [Превью пары А](characters/Pair_A.png) · [Превью пары Б](characters/Pair_B.png)
 
 
